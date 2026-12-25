@@ -1,8 +1,8 @@
 {
   "versionName": "2.9.1",
   "zipFile": "douyin-batch-downloader-chrome.zip",
-  "sha256": "789df026831f070b2dcce5716639652fead4b22a856494102a760b7db7b8202b",
-  "sizeBytes": 87937,
+  "sha256": "9c0bf5ad75b3b31555a86c240b62b8fda12183c7eabbff6c2cfbd703e82cc381",
+  "sizeBytes": 88004,
   "notes": "1. 修复「待下清单显示数量但内容空白」问题：自动提取页面封面兜底展示，并按需同源补拉作品详情无水印直链，未刷新页面也能直接加直接下；\n2. 放宽抖音接口捕获范围覆盖全部列表流，窄窗口下抽屉底栏自适应不裁切；\n3. 无套娃压缩包根目录直出 manifest.json、一键创建桌面图标.cmd 与一键更新插件.cmd。",
-  "publishedAt": "2026-12-25T10:28:35.820Z"
+  "publishedAt": "2026-12-25T10:37:45.873Z"
 }
