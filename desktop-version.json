@@ -1,0 +1,8 @@
+{
+  "versionName": "2.9.0",
+  "zipFile": "douyin-batch-downloader-chrome.zip",
+  "sha256": "c7140c718ecb391bb907d1b5e54465036f0be0e89bd933f0e92f1c69dd75b1fc",
+  "sizeBytes": 86703,
+  "notes": "1. 卡片左上角勾选与右下角下载新增超大隐形热区，且勾了第 1 个作品后自动进入封面连选模式，超好点不误播；\n2. 彻底修复卡片穿模、双下载按钮与 Chrome 下载栏失败重试红叉；\n3. 压缩包改为无套娃结构（解压第一层直接加载）并内置「一键更新插件.cmd」与「一键创建桌面图标.cmd」。",
+  "publishedAt": "2026-12-25T10:07:55.229Z"
+}
