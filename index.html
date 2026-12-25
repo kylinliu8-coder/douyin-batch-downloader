@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>抖音批量下载器 v1.3.0 · 安卓与电脑插件下载</title>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{min-height:100vh;background:#0f1118;color:#f3f5fa;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;padding:24px 16px;display:flex;align-items:center;justify-content:center}
+    .wrap{width:100%;max-width:460px;display:flex;flex-direction:column;gap:14px}
+    .card{background:#171b27;border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:22px;box-shadow:0 20px 50px rgba(0,0,0,.45)}
+    .badge{display:inline-block;padding:4px 10px;border-radius:999px;background:rgba(37,244,238,.14);color:#6df9f5;font-size:12px;font-weight:700;margin-bottom:10px}
+    h1{font-size:22px;margin-bottom:6px}
+    .meta{font-size:13px;color:#99a3b8;margin-bottom:16px}
+    .notes{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:12px;padding:12px 14px;font-size:13px;line-height:1.65;color:#dbe1ef;margin-bottom:18px}
+    .btn{display:block;width:100%;text-align:center;text-decoration:none;padding:14px;border-radius:12px;font-size:15px;font-weight:700;margin-bottom:10px}
+    .btn-primary{background:linear-gradient(135deg,#fe2c55,#ff4f70);color:#fff;box-shadow:0 8px 22px rgba(254,44,85,.35)}
+    .btn-sub{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);color:#eef2fa;font-size:14px}
+    .wx-tip{display:none;background:rgba(255,193,7,.16);border:1px solid rgba(255,193,7,.45);color:#ffe082;border-radius:12px;padding:12px 14px;font-size:13px;line-height:1.6;margin-bottom:14px}
+    .steps{font-size:12.5px;color:#9ea8bd;line-height:1.7}
+    .steps strong{color:#fff}
+    code{background:rgba(255,255,255,.08);padding:1px 6px;border-radius:5px;color:#6df9f5}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="wx-tip" id="wxTip">
+        检测到当前在微信内打开：请点击右上角 <strong>「…」</strong> → 选择 <strong>「在默认浏览器中打开」</strong>，即可直接下载原生 .apk 安装，不会被微信改名加 .1！
+      </div>
+      <span class="badge">主页 · 喜欢 · 收藏高清无水印批量下载</span>
+      <h1>抖音批量下载器 v1.3.0</h1>
+      <div class="meta">安卓安装包 72.9 KB（支持自动更新）· 电脑扩展包 61.7 KB</div>
+      <div class="notes">1. 默认开启手机竖屏 1:1 精简适配界面与 3 列作品网格；<br/>2. 新增公网主备双源自动检查更新（GitHub Pages + 国内 CDN 加速兜底）与 SHA-256 校验一键安装。</div>
+      <a class="btn btn-primary" href="./latest.apk" download="抖音批量下载器-v1.3.0.apk">下载安卓手机 App（v1.3.0）</a>
+      <a class="btn btn-sub" href="./douyin-batch-downloader-chrome.zip" download>下载电脑 Chrome / Edge 扩展包</a>
+      <div class="steps">
+        <strong>安卓手机安装：</strong>下载后点击安装（如提示未知来源按提示允许即可）；装好后以后有新版会自动弹窗一键升级。<br/>
+        <strong>电脑浏览器安装：</strong>解压 zip → 打开 <code>chrome://extensions</code> → 开启右上角「开发者模式」→ 点击「加载已解压的扩展程序」选中解压后的文件夹。
+      </div>
+    </div>
+  </div>
+  <script>
+    if (/MicroMessenger/i.test(navigator.userAgent)) {
+      document.getElementById('wxTip').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
